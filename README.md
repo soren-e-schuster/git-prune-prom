@@ -1,0 +1,1 @@
+Reads a file path argument listing merged git branches, emits line-buffered Prometheus metrics for prunable refs, and tracks local port forward hooks.
