@@ -1,0 +1,5 @@
+# git-prune-prom (soren-e-schuster) local ignores
+*.log
+.DS_Store
+.env.local
+.cache/
